@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: brilliant-aditi-1fbdd45855-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: brilliant-aditi-1fbdd45855
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
